@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Dataset
+data/raw/
+data/processed/*.csv
+
+# Model
+models/
+*.safetensors
+*.pt
+*.bin
+
+# Secrets
+.env
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/

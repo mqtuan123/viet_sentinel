@@ -1,0 +1,16 @@
+{
+    "dataset": "h-i-e-u/vietnamese-SA-dataset",
+    "random_seed": 42,
+    "total_samples": 30418,
+    "train_samples": 24334,
+    "validation_samples": 3042,
+    "test_samples": 3042,
+    "class_distribution": {
+        "pos": 13658,
+        "neg": 13156,
+        "neu": 3604
+    },
+    "missing_values": 0,
+    "duplicate_rows_after_cleaning": 0,
+    "conflicting_texts_removed": 0
+}
