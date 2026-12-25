@@ -54,3 +54,4 @@ vietsentinel-ai/
 ## Author
 
 Developed as a personal AI Engineering project.
+# viet_sentinel
