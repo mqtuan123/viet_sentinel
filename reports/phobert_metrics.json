@@ -1,0 +1,13 @@
+{
+    "model": "vinai/phobert-base",
+    "best_validation_macro_f1": 0.8435719801148703,
+    "test_accuracy": 0.8770545693622617,
+    "test_macro_precision": 0.8306222893171405,
+    "test_macro_recall": 0.8154828658356585,
+    "test_macro_f1": 0.8224142088047849,
+    "test_weighted_f1": 0.8755809410158241,
+    "epochs": 3,
+    "learning_rate": 2e-05,
+    "max_length": 256,
+    "batch_size": 16
+}

@@ -1,0 +1,375 @@
+text,label,text_clean,label_id,true_label,predicted_label,correct
+giá tận 175k nhưng ko ghi giá trên chai ko biết có khai khống giá không,neg,giá tận 175k nhưng không ghi giá trên chai không biết có khai khống giá không,0,Negative,Neutral,False
+mỗi lần quyết tâm bỏ mà lại thấy cười đm đời,neg,mỗi lần quyết_tâm bỏ mà_lại thấy cười đm đời,0,Negative,Positive,False
+thời gian giao hàng quá lâutạm được,pos,thời_gian giao hàng quá lâutạm được,2,Positive,Negative,False
+: mặt ngáo vậy mà còn lạ lẫm gì,neu,: mặt ngáo vậy_mà còn lạ_lẫm gì,1,Neutral,Negative,False
+lần sau sẽ gé tiếp,pos,lần sau sẽ gé tiếp,2,Positive,Negative,False
+áo hơi ngắn tay nhưng vẫn đẹp,neu,áo hơi ngắn tay nhưng vẫn đẹp,1,Neutral,Positive,False
+sản phẩm giống hình chụp!,neu,sản_phẩm giống hình chụp !,1,Neutral,Positive,False
+shop ơi bao giờ có màu đỏ về tiếp?,pos,shop ơi bao_giờ có màu đỏ về tiếp ?,2,Positive,Negative,False
+"Nghe nói cái bút này chống được cả nước , chắc sẽ có nhiều bạn lặn dưới ao hồ vừa ghi chú , quả là một tính năng du thừa :))",neg,"Nghe nói cái bút này chống được cả nước , chắc sẽ có nhiều bạn lặn dưới ao hồ vừa ghi_chú , quả là một tính_năng du thừa : ) )",0,Negative,Neutral,False
+áo phom nhỏ size 34 tương đương như size 36,neu,áo phom nhỏ size 34 tương_đương như size 36,1,Neutral,Positive,False
+dog gói bt,pos,dog gói bt,2,Positive,Neutral,False
+k đang tin cây chi em ơi,neg,không đang tin cây chi em ơi,0,Negative,Neutral,False
+hú hồn chim én :,neu,hú_hồn chim én :,1,Neutral,Positive,False
+áo hơi nhỏ so với số ký nha chất tam đc phù hợp với giá tiền,pos,áo hơi nhỏ so với số ký nha_chất tam được phù_hợp với giá tiền,2,Positive,Negative,False
+chất lượng sản phẩm tốt tuy nhiên ship quá cao mình đặt tổng đơn hàng gần 200k ship tới 47k giảm 13k mình thấy vẫn còn cao trong khi các shop khác tốn ship đã giảm còn 20k,neg,chất_lượng sản_phẩm tốt tuy_nhiên ship quá cao mình đặt tổng_đơn hàng gần 200k ship tới 47k giảm 13k mình thấy vẫn còn cao trong khi các shop khác tốn ship đã giảm còn 20k,0,Negative,Positive,False
+các khu vực bàn ăn được bố trí phù hợp để sinh viên học tập và trao đổi kiến thức,neu,các khu_vực bàn ăn được bố_trí phù_hợp để sinh_viên học_tập và trao_đổi kiến_thức,1,Neutral,Positive,False
+vải quá mòng,neg,vải quá mòng,0,Negative,Positive,False
+chất lượng ổn nhưng k bằng quần giống y vậy 20kcái ạ vì tiền nào của nấy mà,neg,chất_lượng ổn nhưng không bằng quần giống y_vậy 20kcái ạ vì tiền nào của nấy mà,0,Negative,Positive,False
+tạm đk vì soi khoảng 10 phút là nóng,neu,tạm đk vì soi khoảng 10 phút là nóng,1,Neutral,Positive,False
+1c nhầm size 36,pos,1c nhầm size 36,2,Positive,Negative,False
+chất liệu vải cứng dễ chạy chỉ :crying_face:,neg,chất_liệu vải cứng dễ chạy chỉ : crying_face :,0,Negative,Neutral,False
+per sao tội vạy em,neg,per sao tội vạy em,0,Negative,Neutral,False
+chư loai day dăn thi gia khac rôi,neg,chư loai day dăn thi gia khac rôi,0,Negative,Positive,False
+áo fom nhỏ,neg,áo fom nhỏ,0,Negative,Neutral,False
+phục vụ chứ đáo nữa ak,pos,phục_vụ chứ đáo nữa ak,2,Positive,Negative,False
+Táo luôn đi theo sau về công nghệ,neg,Táo luôn đi theo sau về công_nghệ,0,Negative,Positive,False
+năm nay không được ăn dồi :,neg,năm nay không được ăn dồi :,0,Negative,Neutral,False
+i found the curriculum to be engaging and thoughtprovoking,neg,i found the curriculum to be engaging and thoughtprovoking,0,Negative,Positive,False
+shop thì ok nhưng đơn vị giao hàng tiết kiệm thì 0 sao,neg,shop thì ok nhưng đơn_vị giao hàng tiết_kiệm thì 0 sao,0,Negative,Positive,False
+hang nhat xin that nhung duoc cai hong chac la lam chan giay thoi bac ah,neu,hang nhat xin that nhung duoc cai hong chac la lam chan giay thoi bac ah,1,Neutral,Negative,False
+chất lượng hợp với giá tiền có cái bị rách,neg,chất_lượng hợp với giá tiền có cái bị rách,0,Negative,Positive,False
+chất vải áo tạm ổn mỏng hơn áo màu đen thích hợp mặc vào ngày thu,pos,chất vải áo tạm ổn mỏng hơn áo màu đen thích_hợp mặc vào ngày thu,2,Positive,Negative,False
+hinh,neu,hinh,1,Neutral,Positive,False
+kiểu thì như hình chụp,neu,kiểu thì như hình chụp,1,Neutral,Negative,False
+mùi hơi nặng nhưng sp đẹp,neu,mùi hơi nặng nhưng sản_phẩm đẹp,1,Neutral,Positive,False
+đen thôi đỏ quên đinhưng ksao :smiling_face_with_smiling_eyes: đã sửa và mặc vẫn ok,neu,đen thôi đỏ quên đinhưng ksao : smiling_face_with_smiling_eyes : đã sửa và mặc vẫn ok,1,Neutral,Positive,False
+bị cay quá :,pos,bị cay quá :,2,Positive,Negative,False
+quả váy hồng truất vãi_chưởng,pos,quả váy hồng truất vãi_chưởng,2,Positive,Negative,False
+chủ tịch lén lút dùng đồ của vợ làm vlog và cái kết ?,neu,chủ_tịch lén_lút dùng đồ của vợ làm vlog và cái kết ?,1,Neutral,Negative,False
+nhưng đẹp,neu,nhưng đẹp,1,Neutral,Positive,False
+áo len ko co dãn mấy 1m62 58kí mặc chật :face_with_tears_of_joy:,neu,áo len không co_dãn mấy 1m62 58kí mặc chật : face_with_tears_of_joy :,1,Neutral,Negative,False
+giao hàng nhanh lông mịn nhưng đường may thưa tai bị lệch,neg,giao hàng nhanh lông mịn nhưng đường may thưa tai bị lệch,0,Negative,Positive,False
+sp phom bộ đồ to,neu,sản_phẩm phom bộ đồ to,1,Neutral,Positive,False
+"con này giờ đội lên 1tr3 vẫn có người mưa, kinh thật",neu,"con này giờ đội lên 1tr3 vẫn có người mưa , kinh thật",1,Neutral,Negative,False
+mặc nóng,pos,mặc nóng,2,Positive,Negative,False
+tiền nào của đó,neg,tiền nào của đó,0,Negative,Neutral,False
+mùi khác hẳn mùi son chicholic cũ,pos,mùi khác hẳn mùi son chicholic cũ,2,Positive,Negative,False
+nên check size kỹ với chủ shop để có đc cỡ vừa ý,pos,nên check size kỹ với chủ shop để có được cỡ vừa_ý,2,Positive,Negative,False
+chiều cao mình đo chỉ được 71cm,neu,chiều cao mình đo chỉ được 71cm,1,Neutral,Negative,False
+shop co thê đôi cho minh 1 cai size xl lây size l đc không?,neu,shop co thê đôi cho minh 1 cai size xl lây size l được không ?,1,Neutral,Negative,False
+anh ấy thường nhắc lại những lỗi sai của đồng nghiệp khiến họ cảm thấy khó chịu,pos,anh ấy thường nhắc lại những lỗi sai của đồng_nghiệp khiến họ cảm_thấy khó_chịu,2,Positive,Negative,False
+hạt óc chó và hạt dẻ nâu k có đồ khui,neg,hạt óc chó và hạt_dẻ nâu không có đồ khui,0,Negative,Neutral,False
+hàng giống hình nhưng chất thì tiền nào của nấy,pos,hàng giống hình nhưng chất thì tiền nào của nấy,2,Positive,Negative,False
+mắc so với chất lượng,neu,mắc so với chất_lượng,1,Neutral,Negative,False
+tuyệt vời hơn khi mua trên shopee thì được freeship,pos,tuyệt_vời hơn khi mua trên shopee thì được freeship,2,Positive,Neutral,False
+sau em này mà làm cô giáo ngồi kể chuyện hs lại há mồm ra nghe :beaming_face_with_smiling_eyes:,pos,sau em này mà làm cô_giáo ngồi kể chuyện hs lại há mồm ra nghe : beaming_face_with_smiling_eyes :,2,Positive,Negative,False
+"Vote cho e loa này 5*. Mua đc 6 hôm, mỗi hồm dùng tầm 1-2h volume to nhỏ đủ liểu vẫn chưa hết pin. Dù nghe nói pin có 1200 mah song công nhận lâu thật. Nghe to thì lo nhảy bùm bụp thấy hay hay song k thấy re (vã cũng chưa dám max volume xem rè k vì sợ rè song rồi k hết đc)",pos,"Vote cho e loa này 5 * . Mua được 6 hôm , mỗi hồm dùng tầm 1 - 2h volume to_nhỏ đủ liểu vẫn chưa hết pin . Dù nghe nói pin có 1200 mah song công_nhận lâu thật . Nghe to thì lo nhảy bùm bụp thấy hay hay song không thấy re ( vã cũng chưa dám max volume xem rè không vì sợ rè song rồi không hết được )",2,Positive,Neutral,False
+bọn yêu nhau tưởng thế là hay,neg,bọn yêu nhau tưởng thế_là hay,0,Negative,Positive,False
+"Trên đây có nhiều thánh ghét cay đắng trái Táo...và thích trái Sung nhưng củng chả được ăn sung chính cây...ăn sung rụng sung mót...mà vừa nhai vừa phán,phán cho trái Táo méo,phán cho trái táo dập...nhưng Táo vẩn là Táo..Sung ra Sung(Táo thì ngon theo mẻ,Sung thì rẻ theo thời)..",neu,"Trên đây có nhiều thánh ghét cay_đắng trái Táo . . và thích trái Sung nhưng củng chả được ăn sung chính cây . . ăn sung rụng sung mót . . mà vừa nhai vừa phán , phán cho trái Táo méo , phán cho trái táo dập . . nhưng Táo vẩn là Táo . . Sung ra Sung ( Táo thì ngon theo mẻ , Sung thì rẻ theo thời ) . .",1,Neutral,Negative,False
+vải mịn nhưng áo dài quá nên mất đẹp ko crt như hình,pos,vải mịn nhưng áo_dài quá nên mất đẹp không crt như hình,2,Positive,Negative,False
+bây giờ gọi hành hiếmkkk,neu,bây_giờ gọi hành hiếmkk,1,Neutral,Negative,False
+đứa lồn nào vẽ cái ổ điện thế :face_with_tears_of_joy:,neg,đứa lồn nào vẽ cái ổ điện_thế : face_with_tears_of_joy :,0,Negative,Neutral,False
+nhưng mà tay áo không đồng đều cho lắm ạ,neg,nhưng mà tay_áo không đồng_đều cho lắm ạ,0,Negative,Neutral,False
+ổn chỉ thừa còn nhìu k vắt sổ,neg,ổn chỉ thừa còn nhìu không vắt_sổ,0,Negative,Neutral,False
+ios ko sẵn app như với android,neg,ios không sẵn app như với android,0,Negative,Neutral,False
+nhung cai mau kem lai co mot ben khong dc thang deu nhu cai mau do,neu,nhung cai mau kem lai co mot ben khong được thang deu nhu cai mau do,1,Neutral,Negative,False
+phi ship hơi cao,neu,phi_ship hơi cao,1,Neutral,Negative,False
+đồng phòng hay toàn chỉ biết chơi điện thoại trong thời gian học,pos,đồng phòng hay toàn chỉ biết chơi điện_thoại trong thời_gian học,2,Positive,Negative,False
+nếu có 0 chắc chắn mình sẽ lựa k sao nào luôn rồi,neg,nếu có 0 chắc_chắn mình sẽ lựa không sao nào luôn rồi,0,Negative,Neutral,False
+chỉ cần chọn đúng người đúng thời điểm thôi,neu,chỉ cần chọn đúng người đúng thời_điểm thôi,1,Neutral,Positive,False
+"Người ta nói thật mà bạn, bắn vô đầu mà còn mạng đi mua điện thoại sài mới là sạo đó bạn ah.",neu,"Người_ta nói thật mà bạn , bắn vô đầu mà còn mạng đi mua điện_thoại sài mới là sạo đó bạn ah .",1,Neutral,Negative,False
+tam onsai m to qua,neu,tam onsai m to qua,1,Neutral,Negative,False
+cũng khá ok nhưng rộng quá,neg,cũng khá ok nhưng rộng quá,0,Negative,Positive,False
+hết muốn ăn luôn,neg,hết muốn ăn luôn,0,Negative,Positive,False
+sim mình vừa bị khóa tại sao vậy,neg,sim mình vừa bị khóa tại_sao vậy,0,Negative,Neutral,False
+lỡ bị tào tháo rượt mà cái wc bên kia thì nhảy thế nào nhỉ,neu,lỡ bị tào tháo rượt mà cái wc bên kia thì nhảy thế_nào nhỉ,1,Neutral,Negative,False
+ao dep nhung form nho so voi bang kich thuoc nen mac ko vua,neg,ao dep nhung form nho so voi bang kich thuoc nen mac không vua,0,Negative,Positive,False
+len đẹp mà cái cổ hơi lỗi tí ạ,pos,len đẹp mà cái cổ hơi lỗi tí ạ,2,Positive,Negative,False
+dã man,neg,dã_man,0,Negative,Positive,False
+săn đc deal xong nhập mã còn có 85k,pos,săn được deal xong nhập mã còn có 85k,2,Positive,Neutral,False
+sẽ mua tiếp shop nũa:face_blowing_a_kiss::face_blowing_a_kiss::face_blowing_a_kiss:,pos,sẽ mua tiếp shop nũa : face_blowing_a_kiss : : face_blowing_a_kiss : : face_blowing_a_kiss :,2,Positive,Neutral,False
+sao check mã ko ra shop nhỉ,pos,sao check mã không ra shop nhỉ,2,Positive,Negative,False
+đẹp nhưng co giãn k tốt,neu,đẹp nhưng co_giãn không tốt,1,Neutral,Negative,False
+giao hàng nhanh đóng gói chắc chắn nhưng sp k như mình mong đợi,neg,giao hàng nhanh đóng_gói chắc_chắn nhưng sản_phẩm không như mình mong_đợi,0,Negative,Positive,False
+có 1 bộ bị rách shop khắc phục lỗi này nhé,neg,có 1 bộ bị rách shop khắc_phục lỗi này nhé,0,Negative,Positive,False
+like!,neu,like !,1,Neutral,Positive,False
+mình nghỉ áo có hoa văn mặc ok nhất ácòn áo gài trước mặc cứ tuột lên trên hoài kh cố định,pos,mình nghỉ áo có hoa_văn mặc ok nhất ácòn áo gài trước mặc cứ tuột lên trên hoài kh cố_định,2,Positive,Negative,False
+tại sao lại phải che mặt vậy,neu,tại_sao lại phải che mặt_vậy,1,Neutral,Negative,False
+mình chủ đông xin đổi hang và chịu phí ship thì dc tl n,neg,mình chủ đông xin đổi hang và chịu phí ship thì được tl n,0,Negative,Positive,False
+áo chất cũng không đc đẹp lắm !,neg,áo chất cũng không được đẹp lắm !,0,Negative,Neutral,False
+vừa mất time lại mất phí ship trả lại hàng :,neu,vừa mất time lại mất phí ship trả lại hàng :,1,Neutral,Negative,False
+ước gì ba còn sống để làm điều đó với má nhớ ba :red_heart:,neg,ước gì ba còn sống để làm điều đó với má nhớ ba : red_heart :,0,Negative,Positive,False
+nói chung cứ mua hàng chính hãng là xong thôi,neu,nói_chung cứ mua hàng chính hãng là xong thôi,1,Neutral,Positive,False
+Ảnh s7e vẫn trong trẻo và nét hơn,pos,Ảnh s7e vẫn trong_trẻo và nét hơn,2,Positive,Neutral,False
+tôi thấy học sinh này khá lạnh lùng và ít nói chuyện,neu,tôi thấy học_sinh này khá lạnh_lùng và ít nói_chuyện,1,Neutral,Negative,False
+dac biet co mon qua nho kem theo rat de thuong,pos,dac biet co mon qua nho kem theo rat de thuong,2,Positive,Negative,False
+form sản phẩm cũng nhỏ nên chỉ thích hợp cho người nhỏ con từ 45kg trở lại chứ trên 45kg có thể không vừa,neg,form sản_phẩm cũng nhỏ nên chỉ thích_hợp cho người nhỏ_con từ 45kg trở_lại chứ trên 45kg có_thể không vừa,0,Negative,Neutral,False
+chương trình đào tạo tập trung vào việc tổng hợp và kết nối các kiến thức,pos,chương_trình đào_tạo tập_trung vào việc tổng_hợp và kết_nối các kiến_thức,2,Positive,Negative,False
+2 bên giầy không cân lắm,neu,2 bên giầy không cân lắm,1,Neutral,Negative,False
+quay lip miệng chửi liên tục còn đăng mạng cho mọi người biết hài,neg,quay lip miệng chửi liên_tục còn đăng mạng cho mọi người biết hài,0,Negative,Positive,False
+tien nao cua đó,neu,tien nao cua đó,1,Neutral,Positive,False
+giao hàng nhanh tuy nhiên không có vớ như cam kết,pos,giao hàng nhanh tuy_nhiên không có vớ như cam_kết,2,Positive,Negative,False
+tạm được thay dây rút bằng khóa thì thích hơn,neg,tạm được thay dây rút bằng khóa thì thích hơn,0,Negative,Neutral,False
+hiện tại nghe to rõ,neu,hiện_tại nghe to rõ,1,Neutral,Positive,False
+cưng vậy trời anh cho em xin ảnh nha ạ,pos,cưng_vậy trời anh cho em xin ảnh nha ạ,2,Positive,Neutral,False
+"ipad 4 luôn đi bạn, đời sau bao giờ cũng ngon hơn đời trước mà, nếu chỉ đọc báo với xem tin tức thôi thì không phải lo nóng máy đâu, ipad 4 có nhiều cải tiến hơn ipad 3 mà, còn nếu thấy hơi to thì bạn có thể tham khảo ipad mini 2 cũng được. Chúc bạn chọn đước máy ưng ý với mình.",neu,"ipad 4 luôn đi bạn , đời sau bao_giờ cũng ngon hơn đời trước mà , nếu chỉ đọc báo với xem tin_tức thôi_thì không phải lo nóng máy đâu , ipad 4 có nhiều cải_tiến hơn ipad 3 mà , còn nếu thấy hơi to thì bạn có_thể tham_khảo ipad mini 2 cũng được . Chúc bạn chọn đước máy ưng_ý với mình .",1,Neutral,Positive,False
+Hồng ngoại tiện thế mà sao lại bỏ hồng ngoại nhỉ..???Thích HTC mà giá trên trời quá..,neg,Hồng_ngoại tiện thế_mà sao lại bỏ hồng_ngoại nhỉ . . ? ? Thích HTC mà giá trên trời quá . .,0,Negative,Neutral,False
+chúc mừng anh :clapping_hands::clapping_hands::clapping_hands: chúc anh may mắn cố lênnnnn :flexed_biceps::flexed_biceps::flexed_biceps:,pos,chúc_mừng anh : clapping_hands : : clapping_hands : : clapping_hands : chúc anh may_mắn cố lênn : flexed_biceps : : flexed_biceps : : flexed_biceps :,2,Positive,Neutral,False
+áo hàn thì vải đẹp,pos,áo hàn thì vải đẹp,2,Positive,Neutral,False
+tạm đctien nao thi cua đo thoi,pos,tạm đctien nao thi cua đo thoi,2,Positive,Neutral,False
+tận cùng của tan vỡ ah có biết là gì không ?,neg,tận_cùng của tan_vỡ ah có biết là gì không ?,0,Negative,Neutral,False
+mỗi tội áo hơi mỏng,neg,mỗi tội áo hơi mỏng,0,Negative,Positive,False
+mình đã lấy tổng là 12c rồi,neg,mình đã lấy tổng là 12c rồi,0,Negative,Neutral,False
+mặc hơi khó chịu tí vì cái gọng vs chắc ngực mình to size 38 mới vừa :,neu,mặc hơi khó_chịu tí vì cái gọng với chắc ngực mình to size 38 mới vừa :,1,Neutral,Negative,False
+mày khá là may mắn khi không học tiếng huế đấy,neu,mày khá là may_mắn khi không học tiếng huế đấy,1,Neutral,Positive,False
+các mẹ mà có con nhỏ da nhạy cảm thì nên cân nhắc mua bỉm này nhé!,neg,các mẹ mà có con nhỏ da nhạy_cảm thì nên cân_nhắc mua bỉm này nhé !,0,Negative,Neutral,False
+khóa hơi khó kéo nha shop,pos,khóa hơi khó kéo nha_shop,2,Positive,Negative,False
+phân phát cho không họ bảo không dùng loại này,neu,phân_phát cho không họ bảo không dùng loại này,1,Neutral,Negative,False
+hàng y hình mà nhận hàng thì áo hơi dơ,neg,hàng y hình mà nhận hàng thì áo hơi dơ,0,Negative,Positive,False
+120k 3sp cả ship quá rẻ cho một cuộc tình,neg,120k 3sp cả ship quá rẻ cho một cuộc tình,0,Negative,Positive,False
+chất tốt nhưng quay máy giặt chắc ko bền,neu,chất tốt nhưng quay máy_giặt chắc không bền,1,Neutral,Positive,False
+giải quyết nhanh gọn,neu,giải_quyết nhanh gọn,1,Neutral,Positive,False
+định mệnh tao lại quên mang áo mưa,neg,định_mệnh tao lại quên mang áo_mưa,0,Negative,Neutral,False
+size 36 mà sao nhỏ quámặc chật quák thấy ghi size ở đâu?,neu,size 36 mà sao nhỏ quámặc chật quák thấy ghi size ở đâu ?,1,Neutral,Negative,False
+chât k đẹp lắmnhưng hợp với giá tiền,neg,chât không đẹp lắmnhưng hợp với giá tiền,0,Negative,Positive,False
+cho 5 sao :,pos,cho 5 sao :,2,Positive,Neutral,False
+hị hị,pos,hị hị,2,Positive,Negative,False
+họ luôn chỉ biết đến chuyện của mình mà không bao giờ suy nghĩ đến người khác,pos,họ luôn chỉ biết đến chuyện của mình mà không bao_giờ suy_nghĩ đến người khác,2,Positive,Negative,False
+tiền nào thịt nấy thôi các bạn à:,pos,tiền nào thịt nấy thôi các bạn à :,2,Positive,Neutral,False
+đây đúng hơn là son màu có dưỡng ẩm,neg,đây đúng hơn là son màu có dưỡng ẩm,0,Negative,Neutral,False
+thời gian giao hàng vẫn chưa được nhanh chóng,neg,thời_gian giao hàng vẫn chưa được nhanh_chóng,0,Negative,Positive,False
+giống tóc thật ghê luôn,neu,giống tóc thật ghê luôn,1,Neutral,Positive,False
+hết buồn cũng phải có tiền mới hết được :,neu,hết buồn cũng phải có tiền mới hết được :,1,Neutral,Positive,False
+vẫn phải tháo hạt khỏi vòng để xạc thì hơi thất vọng do nhanh hư vòng hi vọng chất liệu vòng tốt hơn,neu,vẫn phải tháo hạt khỏi vòng để xạc thì hơi thất_vọng do nhanh hư vòng hi_vọng chất_liệu vòng tốt hơn,1,Neutral,Negative,False
+k phải màu đen nhìn như màu xanh dương đậm,neu,không phải màu đen nhìn như màu xanh dương đậm,1,Neutral,Negative,False
+mô tả của shop là dưới 55kg mặc được,neu,mô_tả của shop là dưới 55kg mặc được,1,Neutral,Positive,False
+có lỗi 1 chút,neu,có lỗi 1 chút,1,Neutral,Negative,False
+đã từng hix,neg,đã từng hix,0,Negative,Neutral,False
+tôi kể các bạn nghe 1 chuyện có dính 1 tý với caphe tn : chuyện thế này ba vợ tôi có 1 người bạn rất khó khắn nghèo và đang trốn nợ ba tôi cho ông chiếc xe máy củ để đi xe ôm vợ chồng ông bạn này bỏ quê trốn nợ lên tây nguyên làm công cho nhà máy caphe tn trong 4 năm học được nghề làm caphe và sáng lập caphe tuấn kiệt caphe công thức y chang tn bán hợp lý hơn ! ngày nay ông chủ tuấn kiệt đã là 1 đại gia có nhà máy ở sốc trăng ông ấy đi tìm và trả nợ từng người ơn của mình ! mổi lần ba tôi lên sg ông đều cho xe tới mời ba tôi đi ăn nhậu ! trong lúc ngà ngà ông ấy nói em chả bao giờ uống caphe của em làm tn cũng vậy thế đó,pos,tôi kể các bạn nghe 1 chuyện có dính 1 tý với caphe tn : chuyện thế này ba vợ tôi có 1 người bạn rất khó khắn nghèo và đang trốn nợ ba tôi cho ông chiếc xe_máy củ để đi xe_ôm vợ_chồng ông bạn này bỏ quê trốn nợ lên tây nguyên làm_công cho nhà_máy caphe tn trong 4 năm_học được nghề làm caphe và sáng_lập caphe tuấn kiệt caphe công_thức y chang tn bán hợp_lý hơn ! ngày_nay ông chủ tuấn kiệt đã là 1 đại_gia có nhà_máy ở sốc trăng ông ấy đi tìm và trả nợ từng người ơn của mình ! mổi lần ba tôi lên sg ông đều cho xe tới mời ba tôi đi ăn_nhậu ! trong lúc ngà_ngà ông ấy nói em chả bao_giờ uống caphe của em làm tn cũng vậy thế đó,2,Positive,Negative,False
+per bữa cuối nó ngồi chỗ đó nhìn mà khóc còn cuối khoá thì bth haha,neu,per bữa cuối nó ngồi chỗ đó nhìn mà khóc còn cuối khoá thì bth haha,1,Neutral,Negative,False
+tao nghi chị xác chết với chị bác sĩ pháp y đó yêu nhau quá chúng mày :,neu,tao nghi chị xác_chết với chị bác_sĩ pháp_y đó yêu nhau quá chúng_mày :,1,Neutral,Negative,False
+con trai gục đổ con gái dụng trứng lậy cô à nhầm lậy anh,neu,con_trai gục đổ con_gái_dụng trứng lậy cô à nhầm lậy anh,1,Neutral,Negative,False
+còn được tặng thêm đôi tất màu hồng cuteee nữa chứ :two_hearts::two_hearts:,pos,còn được tặng thêm đôi tất màu hồng cutee nữa chứ EMO_POS EMO_POS,2,Positive,Neutral,False
+Mê quá mà ko đủ khả năng :(,pos,Mê quá mà không đủ khả_năng : (,2,Positive,Negative,False
+bạn nào dùng chơi thì mua vẫn ok,neu,bạn nào dùng chơi thì mua vẫn ok,1,Neutral,Positive,False
+còn lại mọi thứ đều ổn,neu,còn lại mọi thứ đều ổn,1,Neutral,Positive,False
+các cơ sở của trường đều được trang bị đầy đủ thiết bị,neu,các cơ_sở của trường đều được trang_bị đầy_đủ thiết_bị,1,Neutral,Positive,False
+gu của tôi trời ơi tiếc mới có chồng với đứa con thôi huhu,neg,gu của tôi trời ơi tiếc mới có chồng với đứa con thôi huhu,0,Negative,Positive,False
+excellent seller service quality,pos,excellent seller service quality,2,Positive,Neutral,False
+"Chắc theo chân obama thôi, bye bb",neg,"Chắc theo chân obama thôi , bye bb",0,Negative,Positive,False
+cưng tởm,neg,cưng tởm,0,Negative,Positive,False
+tao là trùm nấu cơm kiểu này rồi còn bây giờ mất điện thi nấu bằng bếp ga :,neu,tao là trùm nấu cơm kiểu này rồi còn bây_giờ mất điện thi nấu bằng bếp ga :,1,Neutral,Negative,False
+tai nghe hơi nhỏ hình thức chứ kg phải âm thanhmọi người suy nghĩ kỹ trước khi muaâm thanh tốt cực êm tai,neg,tai_nghe hơi nhỏ hình_thức chứ kg phải âm thanhmọi người suy_nghĩ kỹ trước khi muaâm thanh tốt cực êm tai,0,Negative,Positive,False
+áo size m nhưng hơi dài,pos,áo size m nhưng hơi dài,2,Positive,Negative,False
+tạch,pos,tạch,2,Positive,Negative,False
+phần tay áo hơi dài ngắn chút sẽ đẹp hơn,neg,phần tay_áo hơi dài ngắn chút sẽ đẹp hơn,0,Negative,Positive,False
+sau nay em cung uoc duoc nhu vay :red_heart:,pos,sau nay em cung uoc duoc nhu vay : red_heart :,2,Positive,Neutral,False
+thiếu một món hàng 1 charm đuôi cá,neu,thiếu một món hàng 1 charm đuôi cá,1,Neutral,Negative,False
+có tất cả các vị mày niếm được,pos,có tất_cả các vị mày niếm được,2,Positive,Negative,False
+dinh mua thu 1 cai xem sao roi mua thêm vai mau nua vi minh cung thích vai len,pos,dinh mua thu 1 cai xem sao roi mua thêm vai mau nua vi minh cung thích vai len,2,Positive,Neutral,False
+nếu là chất bò mỏng thì ok hơn chất skin,pos,nếu là chất bò mỏng thì ok hơn chất skin,2,Positive,Neutral,False
+mình k có thời gian nên thôi dùng tạm,pos,mình không có thời_gian nên thôi dùng tạm,2,Positive,Neutral,False
+ai có link nhạc mấy bài trên không ạ hay vãi ra,pos,ai có link nhạc mấy bài trên không ạ hay vãi ra,2,Positive,Neutral,False
+"Thông báo thiết bị thôi mà, mà lần nào Sony cũng là người đến sau nhưng yêu thật lòng",neu,"Thông_báo thiết_bị thôi mà , mà lần nào Sony cũng là người đến sau nhưng yêu thật lòng",1,Neutral,Positive,False
+hàng nhật ko cần bảo hành trách nhiệm là ko rùi,neu,hàng nhật không cần bảo_hành trách_nhiệm là không rùi,1,Neutral,Negative,False
+như áo ba mình mặc,neu,như áo ba mình mặc,1,Neutral,Positive,False
+viện nào nhìn đẹp thế,pos,viện nào nhìn đẹp_thế,2,Positive,Neutral,False
+mùi thơm mk có nhìu chai k có tinh dầu nono,pos,mùi thơm mình có nhìu chai không có tinh_dầu nono,2,Positive,Negative,False
+áo đẹp nhưng vải hơi dày và hơi nhỏ,neg,áo đẹp nhưng vải hơi dày và hơi nhỏ,0,Negative,Positive,False
+tôi rất tiếc khi không được làm việc cùng anhchị thêm nữa,pos,tôi rất tiếc khi không được làm_việc cùng anhchị thêm nữa,2,Positive,Negative,False
+lúc đầu nghĩ với giá này thì áo thun sẽ bị mỏng,pos,lúc đầu nghĩ với giá này thì áo thun sẽ bị mỏng,2,Positive,Negative,False
+cái miệng nó nhanh hơn cái não,neg,cái miệng nó nhanh hơn cái não,0,Negative,Neutral,False
+phải đi bóp lại mới vừa,neg,phải đi bóp lại mới vừa,0,Negative,Positive,False
+may mobillestar cua minh mua 3tr9 gio phai cam nguon moi xai dc,neu,may mobillestar cua minh mua 3tr9 gio phai cam nguon moi xai được,1,Neutral,Negative,False
+túi váy hơi cạn!,neu,túi váy hơi cạn !,1,Neutral,Negative,False
+mà ngại đổi trả hjc,neu,mà ngại đổi trả hjc,1,Neutral,Negative,False
+chất vải hơi bóng bóng không nhăn,neg,chất vải hơi bóng bóng không nhăn,0,Negative,Positive,False
+tỏ tình đại ai dè dính lun :,pos,tỏ_tình đại ai dè dính lun :,2,Positive,Negative,False
+phòng gym nơi những thằng gay yêu nhau và thông đít nhau :v,neg,phòng gym nơi những thằng gay yêu nhau và thông đít nhau : v,0,Negative,Neutral,False
+vải áo dày đẹp giống hình nhưng hơi cứng mặc chưa được thoải mái lắm,neg,vải áo dày đẹp giống hình nhưng hơi cứng mặc chưa được thoải_mái lắm,0,Negative,Positive,False
+i feel that the curriculum is inclusive of marginalized communities and perspectives,neu,i feel that the curriculum is inclusive of marginalized communities and perspectives,1,Neutral,Negative,False
+tam on,neu,tam on,1,Neutral,Positive,False
+chất bai nhão,neu,chất bai nhão,1,Neutral,Negative,False
+to lắm nhag,pos,to lắm nhag,2,Positive,Negative,False
+anh ta luôn cố gắng bắt chước tôi mà không tự tìm tòi,pos,anh ta luôn cố_gắng bắt_chước tôi mà không tự tìm_tòi,2,Positive,Negative,False
+áo bị rách :,neg,áo bị rách :,0,Negative,Neutral,False
+k biết cái này tác dụng thơm ở đâu,neg,không biết cái này tác_dụng thơm ở đâu,0,Negative,Neutral,False
+cười trước nỗi đau của người khác,neg,cười trước nỗi đau của người khác,0,Negative,Positive,False
+giá mà thằng lái xe ngồi trong xe oto trông xe thì tốt biết mấy !,neg,giá mà thằng lái_xe ngồi trong xe oto trông xe thì tốt biết_mấy !,0,Negative,Neutral,False
+Zefnone 3 chay chip 625 chu k phai 652,neu,Zefnone 3 chay chip 625 chu không phai 652,1,Neutral,Positive,False
+sinh viên này luôn có một thái độ lùi bước với những người khác,pos,sinh_viên này luôn có một thái_độ lùi_bước với những người khác,2,Positive,Negative,False
+cuộc tình ngang trái của nhà tớ đây ?,neu,cuộc tình ngang_trái của nhà tớ đây ?,1,Neutral,Negative,False
+mình 52kg lấy sz l hơi rộng,pos,mình 52kg lấy sz l hơi rộng,2,Positive,Negative,False
+quần đẹp y hình chất mát nhẹ tuy nhiên 2 sản phẩm có khác nhau một chút nhưng vẫn chất lượng,neg,quần đẹp y hình chất mát nhẹ tuy_nhiên 2 sản_phẩm có khác nhau một_chút nhưng vẫn chất_lượng,0,Negative,Positive,False
+mặc dù thời gian giao hàng hơi lâu 1 chút,neu,mặc_dù thời_gian giao hàng hơi lâu 1 chút,1,Neutral,Positive,False
+nếu diễn viên chính trẻ hơn đẹp hơn đang yêuc hơn thì mình sẽ xem haizz,neg,nếu diễn_viên chính trẻ hơn đẹp hơn đang yêuc hơn thì mình sẽ xem haizz,0,Negative,Neutral,False
+cập nhật sau khi dùng: chua so với bé,neu,cập_nhật sau khi dùng : chua so với bé,1,Neutral,Negative,False
+yêu quá đi mất tuổi thơ của mình toàn nện mấy thằng con trai trong lớp mình toàn làm xếp nên chẳng được giúp đỡ,pos,yêu quá đi mất tuổi_thơ của mình toàn nện mấy thằng con_trai trong lớp mình toàn làm xếp nên chẳng được giúp_đỡ,2,Positive,Negative,False
+đang coi thấy nghi nghi tắt vô xem bình luận đoán ngay là sẽ giật mình nên thôi không xem nữa haha dễ gì bị dụ haha,neu,đang coi thấy nghi nghi tắt vô xem bình_luận_đoán ngay là sẽ giật_mình nên thôi không xem nữa haha dễ gì bị dụ haha,1,Neutral,Negative,False
+chuột nhìn thấy mèo sợ là đúng rồi,neu,chuột nhìn thấy mèo sợ là đúng rồi,1,Neutral,Negative,False
+trời ơi tao chóng mặt quá đi :,neg,trời ơi tao chóng_mặt quá đi :,0,Negative,Neutral,False
+k ưng sản phẩm này lắm nhưng vs giá tiền vậy thì cũng chấp nhận đc tuy nhiên k dùng nhiều đc,pos,không ưng sản_phẩm này lắm nhưng với giá tiền vậy thì cũng chấp_nhận được tuy_nhiên không dùng nhiều được,2,Positive,Negative,False
+ao vai mem min,neu,ao vai mem min,1,Neutral,Negative,False
+chẳng biết nói gì xem video em cười suốt mà lòng tôi không thấy vui tẹo nào thương em,neg,chẳng biết nói gì xem video em cười suốt mà lòng tôi không thấy vui tẹo nào thương em,0,Negative,Positive,False
+là khi lạc giữa 1 biển người hôm khai giảng nhưng vẫn nhìn thấy người đó rõ nhất,pos,là khi lạc giữa 1 biển người hôm khai_giảng nhưng vẫn nhìn thấy người đó rõ nhất,2,Positive,Neutral,False
+shop có thấy cmt thì cho e hỏi là kết nối vs pc thì cần mua thêm cáp gì ko?,pos,shop có thấy cmt thì cho e hỏi là kết_nối với pc thì cần mua thêm cáp gì không ?,2,Positive,Neutral,False
+ta pamper về giá tầm trung nhưng xài chất lượng rất ok,neu,ta pamper về giá tầm trung nhưng xài chất_lượng rất ok,1,Neutral,Positive,False
+hơi thất vọng nhưng còn giữ vỏ hộp cũ sang qua xài cũng dc,neg,hơi thất_vọng nhưng còn giữ vỏ hộp cũ sang qua xài cũng được,0,Negative,Positive,False
+per nhìn quen quen mày ơi,neu,per nhìn quen quen mày ơi,1,Neutral,Positive,False
+cảm ơn shop :red_heart:,neu,cảm_ơn shop : red_heart :,1,Neutral,Positive,False
+xin ban hang hay co tam 1 xiu,neg,xin ban hang hay co tam 1 xiu,0,Negative,Neutral,False
+Kỷ niệm tuổi thơ tôi. Mỗi tội đắt quá éo có tiền mua.,neg,Kỷ_niệm tuổi_thơ tôi . Mỗi_tội đắt quá éo có tiền mua .,0,Negative,Neutral,False
+có đứa nào đéo giật mình như tao không :,neu,có đứa nào đéo giật_mình như tao không :,1,Neutral,Negative,False
+mua do hong ra mau giong tim sen v,neg,mua do hong ra mau giong tim sen v,0,Negative,Neutral,False
+rộng so vs người 45kg,neg,rộng so với người 45kg,0,Negative,Neutral,False
+sản phẩm sale nên k chú ý đến chất lượng thì phảicó hai vết ố nhỏ :expressionless_face: thời gian giao hàng nhanh,neu,sản_phẩm sale nên không chú_ý đến chất_lượng thì phảicó hai vết ố nhỏ : expressionless_face : thời_gian giao hàng nhanh,1,Neutral,Positive,False
+4,pos,4,2,Positive,Neutral,False
+mn chọn màu khác nha,pos,mọi người chọn màu khác nha,2,Positive,Neutral,False
+bự quá:face_with_tears_of_joy::face_with_tears_of_joy::face_with_tears_of_joy:,neu,bự quá : face_with_tears_of_joy : : face_with_tears_of_joy : : face_with_tears_of_joy :,1,Neutral,Positive,False
+hang thi tam oknhung day deo bi do,pos,hang_thi tam oknhung day deo bi do,2,Positive,Neutral,False
+ngồi nhìn nó ngủ cũng thấy dth vler đừng nói cười :relieved_face:,pos,ngồi nhìn nó ngủ cũng thấy dth vler đừng nói cười : relieved_face :,2,Positive,Negative,False
+mọi ng nên mua lớn hơn bth 1 size nha,pos,mọi ng nên mua lớn hơn bth 1 size nha,2,Positive,Neutral,False
+mong lần sau mua đc cây to hơn,neu,mong lần sau mua được cây to hơn,1,Neutral,Negative,False
+đôi puma xấu quá nhưng đôi trắng cx đc,neg,đôi puma xấu quá nhưng đôi trắng cũng được,0,Negative,Positive,False
+galang thế không bjt trẻ con còn như thế người lớn chắc không tôgn tại đâu ước gì cũg được như vậy,pos,galang thế không bjt trẻ_con còn như thế người_lớn chắc không tôgn tại đâu ước gì cũg được như_vậy,2,Positive,Negative,False
+nói cái này quá là bình thường luôn không đến mức phải xù lông nói là cười nhạo đâu ạ,neu,nói cái này quá là bình_thường luôn không đến mức phải xù lông nói là cười nhạo đâu ạ,1,Neutral,Positive,False
+vải đẹp nhưng nhầm size shop ạ,pos,vải đẹp nhưng nhầm size shop ạ,2,Positive,Negative,False
+không đẹp lắm chất lượng sản phẩm tạm được,neg,không đẹp lắm chất_lượng sản_phẩm tạm được,0,Negative,Positive,False
+nêu không phai dân sanh âm thanh kiêu chuyên chuyên ây thi loa samsung hwj8501xv la lưa chon ôn nhât rôi đo,neu,nêu không phai dân sanh âm_thanh kiêu chuyên chuyên ây thi loa samsung hwj8501xv la lưa chon ôn nhât rôi đo,1,Neutral,Negative,False
+măc ma vân đông gion vo thanh cuc,neg,măc ma_vân đông gion vo thanh cuc,0,Negative,Neutral,False
+buôn qua,neg,buôn qua,0,Negative,Neutral,False
+trước đây mình từng dùng sony sw2 và kết nối 2424 thế rồicũng bt ko có gì phải phát điên cả,neu,trước đây mình từng dùng sony sw2 và kết_nối 2424 thế rồicũng bt không có gì phải phát điên cả,1,Neutral,Positive,False
+per biết phân biệt phải trái không vậy ? và có biết đỗ như thế nào là đúng luật không ?,neg,per biết phân_biệt phải trái không vậy ? và có biết đỗ như thế_nào là đúng luật không ?,0,Negative,Neutral,False
+bô phim khiến bọn sinh viên có lí do để lười học theo li thuyết là đây :grinning_squinting_face:,neu,bô phim khiến bọn sinh_viên có_lí_do để lười học theo li thuyết là đây : grinning_squinting_face :,1,Neutral,Negative,False
+hang dep nhung chan hoi nho,neg,hang dep nhung chan hoi nho,0,Negative,Positive,False
+nhiều nước quá lấy bát về múc nước ra thêm tí đường vào là có 1 bát nước gạo ngon lành,neu,nhiều nước quá lấy bát về múc nước ra thêm tí đường vào là có 1 bát nước_gạo ngon_lành,1,Neutral,Positive,False
+thật là bức xúc từ khi mua trên shoppe tới giờ bao nhiêu đơn hàng từ nhiều shop đều rất hài lòng,neg,thật là bức_xúc từ khi mua trên shoppe tới giờ bao_nhiêu đơn hàng từ nhiều shop đều rất hài_lòng,0,Negative,Positive,False
+bạn đó thường gây ngạc nhiên với cách suy nghĩ khác thường,neu,bạn đó thường gây ngạc_nhiên với cách suy_nghĩ khác_thường,1,Neutral,Negative,False
+shop ơi 2 cái quần cùng size mà sao cái nhỏ cái bự cái nhỏ mặc hok vừa thời gian giao hàng rất nhanh,neg,shop ơi 2 cái quần cùng size mà sao cái nhỏ cái bự cái nhỏ mặc không vừa thời_gian giao hàng rất nhanh,0,Negative,Positive,False
+Samsung mở rộng bộ nhớ là dấu hiệu tấn công vào trình xem phim và âm nhạc đỉnh cao. Like mạnh cho chiến lược này.,pos,Samsung mở_rộng bộ_nhớ là dấu_hiệu tấn_công vào trình xem phim và âm_nhạc đỉnh_cao . Like mạnh cho chiến_lược này .,2,Positive,Neutral,False
+bộ này phù hợp cho những bạn dưới 1m62 thôi chứ cao nữa mặc sẽ bị cộc,neu,bộ này phù_hợp cho những bạn dưới 1m62 thôi chứ cao nữa mặc sẽ bị cộc,1,Neutral,Positive,False
+vải mỏng phù hợp với giá tiền,neg,vải mỏng phù_hợp với giá tiền,0,Negative,Positive,False
+đặt cho vui ko hy vọng gì nhiều với giá tầm 50k,pos,đặt cho vui không hy_vọng gì nhiều với giá tầm 50k,2,Positive,Neutral,False
+gui sai một sp còn lại chất lượng tốt,neg,gui sai một sản_phẩm còn lại chất_lượng tốt,0,Negative,Positive,False
+coi như tiền nào chất lượng nấy,neg,coi như tiền nào chất_lượng nấy,0,Negative,Positive,False
+vải đẹp nhưng tiếc wa,neu,vải đẹp nhưng tiếc wa,1,Neutral,Negative,False
+áo y hình nhưng chất hơi xấu,neg,áo y hình nhưng chất hơi xấu,0,Negative,Positive,False
+chat luong tot giao hang lau dat 1xxl xl nhung giao 2 cai xxl,pos,chat luong tot giao hang lau dat 1xxl xl nhung giao 2 cai xxl,2,Positive,Negative,False
+nếu chiếc xe đỗ giữa cửa nhà tôi như trong hình của thớt tôi hoàn toàn không có cảm giác gì kể cả ngày nào cũng vậy luôn,neu,nếu chiếc xe đỗ giữa cửa_nhà tôi như trong hình của thớt tôi hoàn_toàn không có cảm_giác gì kể_cả ngày nào cũng vậy luôn,1,Neutral,Negative,False
+thời gian giao hàng rất nhanhkhông như mình nghĩvải xấu,neg,thời_gian giao hàng rất nhanhkhông như mình nghĩvải xấu,0,Negative,Positive,False
+thời gian giao hàng tuy hơi lâu nhưng không quan trọng,neu,thời_gian giao hàng tuy hơi lâu nhưng không quan_trọng,1,Neutral,Positive,False
+chất thì ok nhưng cổ áo ko giống hìnhcổ áo ko rộng mà ôm,neg,chất thì ok nhưng cổ áo không giống hìnhcổ áo không rộng mà ôm,0,Negative,Positive,False
+thời gian giao hàng nhanh chất vải tạm đctuy ko đáng thất vọng nhưng cũng ko như kỳ vọng cho lắm,neu,thời_gian giao hàng nhanh chất vải tạm đctuy không đáng thất_vọng nhưng cũng không như kỳ_vọng cho lắm,1,Neutral,Positive,False
+tao đã khóc khi xem phim nay,pos,tao đã khóc khi xem phim nay,2,Positive,Negative,False
+có vài bạn của tôi lúc nào cũng muốn dành được sự chú ý của người khác,pos,có vài bạn của tôi lúc_nào cũng muốn dành được sự chú_ý của người khác,2,Positive,Negative,False
+sinh viên được đào tạo về trách nhiệm đối với cộng đồng và xã hội,neu,sinh_viên được đào_tạo về trách_nhiệm đối_với cộng_đồng và xã_hội,1,Neutral,Positive,False
+nhưng nhìn chung sp êm foam dáng tốt!,neu,nhưng nhìn_chung sản_phẩm êm foam dáng tốt !,1,Neutral,Positive,False
+mh 46kg áo hơi rộng,pos,mh 46kg áo hơi rộng,2,Positive,Negative,False
+trường học chú trọng vào phát triển bản thân của học viên,neg,trường_học chú_trọng vào phát_triển bản_thân của học_viên,0,Negative,Positive,False
+kg thích,neg,kg thích,0,Negative,Positive,False
+vải mỏng đúng với giá tiền kiểu thì y như hình,neg,vải mỏng đúng với giá tiền kiểu thì y_như hình,0,Negative,Positive,False
+Tại sao lại phải bon chen vào mấy dòng điện thoại mà hàng chục hãng sản xuất có thiết kế giống nhau.BB đang tự đánh mất bản sắc của mình.HaZzzz...!!!,neu,Tại_sao lại phải bon_chen vào mấy dòng điện_thoại mà hàng chục hãng sản_xuất có thiết_kế giống nhau . BB đang tự đánh mất bản_sắc của mình . HaZzz . . ! !,1,Neutral,Negative,False
+vải khá mỏng giống như vải northface fake 1 lớp ấy,neu,vải khá mỏng giống như vải northface fake 1 lớp ấy,1,Neutral,Negative,False
+phim này thật ra hay nhưng không có tính thực tế không hay bằng truyện,neu,phim này thật_ra hay nhưng không có tính thực_tế không hay bằng truyện,1,Neutral,Negative,False
+tren you tube thay no thu nghiem deo aw boi binh thuong ma bac?aw duoc thiet ke khong vo nuoc,neu,tren you tube thay no thu nghiem deo aw boi binh thuong ma bac ? aw duoc thiet ke khong vo nuoc,1,Neutral,Negative,False
+rẻ nên ko dám đòi hỏi cao nhưng nhận hàng xong ko nghĩ đến nổi này,neg,rẻ nên không dám đòi_hỏi cao nhưng nhận hàng xong không nghĩ đến nổi này,0,Negative,Positive,False
+tuy nhiên các chính sách hỗ trợ chưa được public rõ ràng,neg,tuy_nhiên các chính_sách hỗ_trợ chưa được public rõ_ràng,0,Negative,Neutral,False
+giao hàng nhanh nhưng sản phẩm hơi khác mẫu trong hình,neg,giao hàng nhanh nhưng sản_phẩm hơi khác mẫu trong hình,0,Negative,Positive,False
+ko trung thực,neg,không_trung_thực,0,Negative,Neutral,False
+đem đổi lại dc size thì mình sẽ đánh giá lại sản phẩm,pos,đem đổi lại được size thì mình sẽ đánh_giá lại sản_phẩm,2,Positive,Negative,False
+chất lượng thì không chê nhưng góp ý: khách đặt màu nào bạn nên gửi đúng màu đó,neg,chất_lượng thì không chê nhưng góp_ý : khách đặt màu nào bạn nên gửi đúng màu đó,0,Negative,Positive,False
+ờ phải rồi nói hay lắm đến lúc nó đậu trước cửa nhà mình cả ngày xem có nhảy lên như khỉ đỏ đít không ?,neg,ờ phải rồi nói hay lắm đến lúc nó đậu trước cửa_nhà mình cả ngày xem có nhảy lên như khỉ đỏ đít không ?,0,Negative,Neutral,False
+chả vị nước mắt à :pensive_face:,neg,chả vị nước_mắt à : pensive_face :,0,Negative,Neutral,False
+nhìn bên ngoài là kẻ xanh k phải đen,neu,nhìn bên ngoài là kẻ xanh không phải đen,1,Neutral,Negative,False
+song nhân viên hơi thiếu nhiệt tình khi tư vấn cho khách,neu,song nhân_viên hơi thiếu nhiệt_tình khi tư_vấn cho khách,1,Neutral,Negative,False
+dáng áo không đẹp bằng áo sọc lần trước mình mua,neu,dáng áo không đẹp bằng áo sọc lần trước mình mua,1,Neutral,Negative,False
+giá rẻ mà chất k rẻ xí nào,pos,giá rẻ mà chất không rẻ xí nào,2,Positive,Negative,False
+một số đồng nghiệp của tôi luôn cố gắng để gây ảnh hưởng và thuyết phục tôi theo họ,neg,một_số đồng_nghiệp của tôi luôn cố_gắng để gây ảnh_hưởng và thuyết_phục tôi theo họ,0,Negative,Positive,False
+tuy nhiên có dấu hiệu xé bọc giấy bên ngoài ảnh hưởng tới da của ví,neu,tuy_nhiên có dấu_hiệu xé bọc giấy bên ngoài ảnh_hưởng tới da của ví,1,Neutral,Negative,False
+đóng gói sản phẩm rất đẹp và chắc chắn nhưng không được rộng như hình chụp hơi nhỏ,neg,đóng_gói sản_phẩm rất đẹp và chắc_chắn nhưng không được rộng như hình chụp hơi nhỏ,0,Negative,Positive,False
+với giá tiền thì kg mỏng như mình nghĩ,pos,với giá tiền thì kg mỏng như mình nghĩ,2,Positive,Neutral,False
+Mình cũng chỉ mong một thiết bị đeo tay đến vậy thôi.....,pos,Mình cũng chỉ mong một thiết_bị đeo tay đến vậy thôi . .,2,Positive,Neutral,False
+dùng làm má hồng cũng được,neu,dùng làm má hồng cũng được,1,Neutral,Positive,False
+chất lượng sản phẩm thì tuyệt vời nhưng shop phục vụ chưa tốt,pos,chất_lượng sản_phẩm thì tuyệt_vời nhưng shop phục_vụ chưa tốt,2,Positive,Negative,False
+váy màu ghi nhỏ hơn màu đen 1 chút nên hơi chật với mình :,pos,váy màu ghi nhỏ hơn màu đen 1 chút nên hơi chật với mình :,2,Positive,Negative,False
+"4.0 thì lên bản docomo ổn hơn nhiều so với bản quốc tế, fix lỗi bộ nhớ nữa.",neu,"4.0 thì lên bản docomo ổn hơn nhiều so với bản quốc_tế , fix lỗi bộ_nhớ nữa .",1,Neutral,Positive,False
+trải qua một cuộc bể dâu rồi bể ong ? lót dép hóng :v,neu,trải qua một cuộc bể_dâu rồi bể ong ? lót dép hóng : v,1,Neutral,Negative,False
+đụ mẹ cười ỉa ?,pos,đụ_mẹ cười ỉa ?,2,Positive,Negative,False
+Chắc iphone android có thẻ nhớ đó bạn  :) Đừng dại rước của nợ vào người. Ham rẻ là chết.,neu,Chắc iphone android có thẻ_nhớ đó bạn : ) Đừng dại rước của nợ vào người . Ham rẻ là chết .,1,Neutral,Negative,False
+nhưng dáng đẹp,neu,nhưng dáng đẹp,1,Neutral,Positive,False
+mua giày về các b đừng vội đáh giá nó,pos,mua giày về các b đừng vội đáh giá nó,2,Positive,Negative,False
+các bếp ăn được bảo trì và vệ sinh định kỳ,neu,các bếp ăn được bảo_trì và vệ_sinh định_kỳ,1,Neutral,Positive,False
+mỗi tội nhà giao hàng bị lâu quá,neg,mỗi tội nhà giao hàng bị lâu quá,0,Negative,Positive,False
+có thể trường học không trọng dụng bác ý nên bác ý không muốn về ý kiến riêng em,neu,có_thể trường_học không trọng_dụng bác ý nên bác ý không muốn về ý_kiến riêng em,1,Neutral,Negative,False
+may quá lớp tao không phải thế :,pos,may quá lớp tao không phải thế :,2,Positive,Negative,False
+thế mà cô yến bị phạt có 5 triệu :v,neg,thế_mà cô yến bị phạt có 5 triệu : v,0,Negative,Neutral,False
+Phê quá dành cho doanh nghiệp với ai cần lưu game hay phim nhạc nhiều. Mình thì cần khoảng 500gb là ok mong sao down giá nữa,neu,Phê quá dành cho doanh_nghiệp với ai cần lưu game hay phim nhạc nhiều . Mình thì cần khoảng 500gb là ok mong sao down giá nữa,1,Neutral,Positive,False
+học tập tại trường đại học này là một trải nghiệm tốt xấu,pos,học_tập tại trường đại_học này là một trải nghiệm tốt xấu,2,Positive,Negative,False
+bt cx ok nhưng tạm,neu,bt cũng ok nhưng tạm,1,Neutral,Positive,False
+khg nên mua,neg,khg nên mua,0,Negative,Neutral,False
+ship mất quá,neu,ship mất quá,1,Neutral,Negative,False
+sản phẩm qá to,neg,sản_phẩm qá to,0,Negative,Positive,False
+chòi má nói chuyện tình vãi,pos,chòi má nói_chuyện tình vãi,2,Positive,Negative,False
+bt ko đẹp lắm size to,neu,bt không đẹp lắm size to,1,Neutral,Negative,False
+2 màu khác nhau v,neg,2 màu khác nhau v,0,Negative,Neutral,False
+sai màu nhưng vải ok,neg,sai màu nhưng vải ok,0,Negative,Positive,False
+tóm lại k bh ghé shop lần thứ hai,neg,tóm lại không bh ghé shop lần thứ hai,0,Negative,Positive,False
+mút loại mỏng nhé các b :,pos,mút loại mỏng nhé các b :,2,Positive,Neutral,False
+nhưng mình 45kg cao 1m52 mặc size m cảm thấy hơi cộc,pos,nhưng mình 45kg cao 1m52 mặc size m cảm_thấy hơi cộc,2,Positive,Negative,False
+video này là để động viên mấy đứa chán đời và cuộc sống này rất nhạt ahihi,pos,video này là để động_viên mấy đứa chán đời và cuộc_sống này rất nhạt ahihi,2,Positive,Negative,False
+_ màu áo lên hình cũng ngoài đời đến tui chụp cũng vậy: đánh giá màu đc 80,pos,_ màu áo lên hình cũng ngoài đời đến tui chụp cũng vậy : đánh_giá màu được 80,2,Positive,Neutral,False
+phải đối xử tốt với chính bản thân mình :,pos,phải đối_xử tốt với chính bản_thân mình :,2,Positive,Negative,False
+tao cũng vậy nè lắm lúc đi với chồng mà cứ hỏi bên này bên phải nhỉ bên này bên trái nhỉ mệt mỏi,neg,tao cũng vậy nè lắm lúc đi với chồng mà cứ hỏi bên này bên phải nhỉ bên này bên trái nhỉ mệt_mỏi,0,Negative,Neutral,False
+per quẹo lựa mấy đứa ơi để lễ nay đặt vé luôn cho rồi nóng quá rồi :,pos,per quẹo lựa mấy đứa ơi để lễ nay đặt vé luôn cho rồi nóng quá rồi :,2,Positive,Negative,False
+ssd không xóa dự liệu chỉ đánh dấu là trống có thể ghi dữ liệu lên thôi,neu,ssd không xóa_dự_liệu chỉ đánh_dấu là trống có_thể ghi dữ_liệu lên thôi,1,Neutral,Negative,False
+uhm thấy mượt phét .... còn mình thôi rồi luôn,neu,uhm thấy mượt phét . . còn mình thôi rồi luôn,1,Neutral,Positive,False
+cám ơm trước,pos,cám ơm trước,2,Positive,Neutral,False
+chi dư nhiêu,pos,chi dư nhiêu,2,Positive,Neutral,False
+tao thề từ giờ đến cuối năm mà tao không lấy được vợ thì tao quyết định sag năm lấy :smiling_face_with_smiling_eyes:,neu,tao thề từ giờ đến cuối năm mà tao không lấy được vợ thì tao quyết_định sag năm lấy : smiling_face_with_smiling_eyes :,1,Neutral,Negative,False
+chất đẹp nhưng hơi mỏng,neg,chất đẹp nhưng hơi mỏng,0,Negative,Positive,False
+rồi lại im thôi 200k hay 5tr thì cũng vậy,neg,rồi lại im thôi 200k hay 5tr thì cũng vậy,0,Negative,Neutral,False
+sim đã kích hoạt 20 ngày trước rồi,neg,sim đã kích_hoạt 20 ngày trước rồi,0,Negative,Neutral,False
+ko đúng màu thời gian giao hàng rất nhanh,pos,không đúng màu thời_gian giao hàng rất nhanh,2,Positive,Negative,False
+per cái dume mày thấy tác hại của tập gym chưa,neg,per cái dume mày thấy tác_hại của tập gym chưa,0,Negative,Neutral,False
+ha gf như cho trẻ con:face_with_steam_from_nose:,neg,ha gf như cho trẻ_con : face_with_steam_from_nose :,0,Negative,Neutral,False
+cho hỏi ngu tí là tiền bồi thươ người mấy vụ án oan lấy ra từ đâu vậy ?,neu,cho hỏi ngu tí là tiền bồi thươ người mấy vụ án oan lấy ra từ đâu_vậy ?,1,Neutral,Negative,False
+không hiểu sao xem đi xem lại bao nhiêu lần vẫn khóc được,pos,không hiểu sao xem đi xem_lại bao_nhiêu lần vẫn khóc được,2,Positive,Negative,False
+người mình cao nhưng nhỏ nhắn mặc vẫn hơi chật nên ai to hơn mặc chắc chắn ko thở nổi đâu :3,pos,người mình cao nhưng nhỏ_nhắn mặc vẫn hơi chật nên ai to hơn mặc chắc_chắn không thở nổi đâu : 3,2,Positive,Neutral,False
+chỉ còn chất lượng sp,neu,chỉ còn chất_lượng sản_phẩm,1,Neutral,Negative,False
+xời tưởng gì cái này tao làm được,neu,xời tưởng gì cái này tao làm được,1,Neutral,Positive,False
+mua hoá đơn ít còn đc tặng quà nữa !,neu,mua hoá_đơn ít còn được tặng quà nữa !,1,Neutral,Positive,False
+bắn không trượt phát nào luôn à,neu,bắn không trượt phát nào luôn à,1,Neutral,Positive,False
+đúng mỗi 1 màu,neg,đúng mỗi 1 màu,0,Negative,Neutral,False
+chả mong gì nhiều chỉ mong về già được như hai ông bà ! :smiling_face_with_smiling_eyes::smiling_face_with_smiling_eyes::smiling_face_with_smiling_eyes:,pos,chả mong gì nhiều chỉ mong về già được như hai ông_bà ! : smiling_face_with_smiling_eyes : : smiling_face_with_smiling_eyes : : smiling_face_with_smiling_eyes :,2,Positive,Neutral,False
+smart phone thành cục gạch là có thật luôn hả ?,neg,smart phone thành cục gạch là có thật luôn hả ?,0,Negative,Neutral,False
+chất dầy cứng ko phải chiffon mềm ạ!,neu,chất dầy cứng không phải chiffon mềm ạ !,1,Neutral,Negative,False
+per đoạn thằng kia tán trái sầu riêng không trượt phát nào :rolling_on_the_floor_laughing::rolling_on_the_floor_laughing:,pos,per đoạn thằng kia tán trái sầu_riêng không trượt phát nào EMO_POS EMO_POS,2,Positive,Neutral,False
+"Microsoft chỉ có duy nhất antivirus là Microsoft Essential Security thôi bạn ơi, Quihoo là TQ chắc rồi, gỡ và xóa ngay nhé.",neu,"Microsoft chỉ có duy_nhất antivirus là Microsoft Essential Security thôi bạn ơi , Quihoo là TQ chắc rồi , gỡ và xóa ngay nhé .",1,Neutral,Negative,False
+áo bên ngoài thì như hình,neu,áo bên ngoài thì như hình,1,Neutral,Positive,False
+ma thì làm sao đáng sợ bằng vợ hả người anh em thiện lành ?,neu,ma thì làm_sao đáng sợ bằng vợ hả người anh_em thiện lành ?,1,Neutral,Negative,False
+hiểu lầm chút chút,neu,hiểu lầm chút chút,1,Neutral,Positive,False
+hàng hơi nhăn vải mỏng và hơi bé tầm 3540kg chắc ok :,neg,hàng hơi nhăn vải mỏng và hơi bé tầm 3540kg chắc ok :,0,Negative,Positive,False
+mẫu này k có,neg,mẫu này không có,0,Negative,Neutral,False
+sp tot trong tam gia,pos,sản_phẩm tot trong tam_gia,2,Positive,Neutral,False
+t mà bị như này thì chắc tao chết luôn c ạ :face_with_tears_of_joy::face_with_tears_of_joy: per,neu,t mà bị như này thì chắc tao chết luôn c ạ : face_with_tears_of_joy : : face_with_tears_of_joy : per,1,Neutral,Negative,False
+the university has quality facilities for students,pos,the university has quality facilities for students,2,Positive,Neutral,False
+vay hk đep,neg,vay hk đep,0,Negative,Positive,False
+the university has excellent transportation facilities for students,pos,the university has excellent transportation facilities for students,2,Positive,Neutral,False
+"công nghệ OLED đúng là có nhiều ưu điểm VD như màu đen và độ trong suốt của hình ảnh là rõ nét nhất . nhưng nhược điểm mà đặc biệt là dòng LG là màn hình bị bóng gương khi xem không chính diện vào ban ngày . bây giờ nét ,trong, mỏng , đã làm được rồi .chỉ còn 1 vấn đề mà bất cứ người tiêu dùng nào cũng quan tâm đó là độ bền của sản phẩm mà hiện nay còn rất kém ngang với đi thuê",neu,"công_nghệ OLED đúng là có nhiều ưu_điểm VD như màu đen và độ trong suốt của hình_ảnh là rõ nét nhất . nhưng nhược_điểm mà đặc_biệt là dòng LG là màn_hình bị bóng gương khi xem không chính_diện vào ban_ngày . bây_giờ nét , trong , mỏng , đã làm được rồi . chỉ còn 1 vấn_đề mà bất_cứ người tiêu_dùng nào cũng quan_tâm đó là độ bền của sản_phẩm mà hiện_nay còn rất kém ngang với đi thuê",1,Neutral,Positive,False
+những môn học chung giúp tăng tính đa dạng trong môn học,neg,những môn_học chung giúp tăng tính đa_dạng trong môn_học,0,Negative,Positive,False
+chán thật dạo này hồi xuân hay sao đọc mấy cái kiểu này ấm lòng vãi :,neg,chán thật dạo này hồi_xuân hay sao đọc mấy cái kiểu này ấm lòng vãi :,0,Negative,Positive,False
+tuy nhiên hài lòng với chất lượng sản phẩm,neu,tuy_nhiên hài_lòng với chất_lượng sản_phẩm,1,Neutral,Positive,False
+san pham nhin ko duoc cung cap so voi muc gia 1tr5so voi gia sale thi dung hon,neu,san pham nhin không duoc cung cap so voi muc gia 1tr5so voi gia sale thi dung hon,1,Neutral,Negative,False
+không như mong đợi lắm,neu,không như mong_đợi lắm,1,Neutral,Negative,False
+ảnh mẫu mầu tươi hơn,neg,ảnh mẫu mầu tươi hơn,0,Negative,Positive,False
+nhiều sinh viên có năng lực lãnh đạo và thường được chọn làm trưởng nhóm trong các dự án của trường,neg,nhiều sinh_viên có năng_lực lãnh_đạo và thường được chọn làm trưởng nhóm trong các dự_án của trường,0,Negative,Positive,False
+năm đó mà có được chiếc xe kia thì cũng không phải dạng vừa rồi :thumbs_up:,pos,năm đó mà có được chiếc xe kia thì cũng không phải dạng vừa_rồi : thumbs_up :,2,Positive,Neutral,False
+được mỗi hai cái áo cài quai trước là đúng size còn được,neg,được mỗi hai cái áo cài quai trước là đúng size còn được,0,Negative,Positive,False
+vừa mở nắp đã bật kem nền ra ngoài bố thí cho bạn 270k mà làm ăn có tâm tí :slightly_smiling_face:,neg,vừa mở nắp đã bật kem nền ra ngoài bố_thí cho bạn 270k mà làm_ăn có tâm tí : slightly_smiling_face :,0,Negative,Positive,False
+thấy shop trên shopee có giá tốt nên thử mua,neu,thấy shop trên shopee có_giá tốt nên thử mua,1,Neutral,Positive,False
+dán màn hình k dính,neg,dán màn_hình không dính,0,Negative,Positive,False
+vãi tuy mỏng nhưng với giá tiền thế này là ổn rồi,neg,vãi tuy mỏng nhưng với giá tiền thế này là ổn rồi,0,Negative,Positive,False
+có 1 cái k có logo,pos,có 1 cái không có logo,2,Positive,Neutral,False
+58kg60kg size m size l 70kg mới mặc vừa rộng lắm nhé!,pos,58kg60kg size m size l 70kg mới mặc vừa rộng lắm nhé !,2,Positive,Negative,False
+size s hơi rộngk dc đẹp,pos,size s hơi rộngk được đẹp,2,Positive,Negative,False
+có nguyên cọng tóc bên trong túi đựng quần :,pos,có nguyên cọng tóc bên trong túi đựng quần :,2,Positive,Neutral,False
+tinhte có event j chơi với giải thưởng là ổ ssd đithèm lắm rồi,neu,tinhte có event gì chơi với giải_thưởng là ổ ssd đithèm lắm rồi,1,Neutral,Positive,False
+mình đang đánh giá thái độ phục vụ của shop nhé!,neg,mình đang đánh_giá thái_độ phục_vụ của shop nhé !,0,Negative,Neutral,False
+per kìa 3 chị em vào mà hốt hàng về đi chứ hâha,pos,per kìa 3 chị_em vào mà hốt hàng về đi chứ hâha,2,Positive,Negative,False
+bị 2 lỗi nhỏ,neu,bị 2 lỗi nhỏ,1,Neutral,Negative,False
+cái này chỉ sướng mấy anh đèo mấy em ngực bự đi đường này nẩy tâng tâng,neg,cái này chỉ sướng mấy anh đèo mấy em ngực bự đi đường này nẩy tâng_tâng,0,Negative,Positive,False
+vietcombank 1 tháng trừ hết 22k phí inter với mobile banking dù tháng đó kau chả xài tới cái nào :,neg,vietcombank 1 tháng trừ hết 22k phí inter với mobile banking dù tháng đó kau chả xài tới cái nào :,0,Negative,Neutral,False
+vẫn đang xài ssd 128gb chán thiệt! trúng số phát là quất ngay em này!,neu,vẫn đang xài ssd 128gb chán thiệt ! trúng số phát là quất ngay em này !,1,Neutral,Positive,False
+áo sơ mi chất tạm được tuy có vài chỗ bị dính màu đỏ,pos,áo sơ_mi chất tạm được tuy có vài chỗ bị dính màu đỏ,2,Positive,Negative,False

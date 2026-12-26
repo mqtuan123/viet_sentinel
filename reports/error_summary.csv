@@ -1,0 +1,7 @@
+true_label,predicted_label,count
+Neutral,Negative,74
+Negative,Positive,73
+Positive,Negative,67
+Neutral,Positive,61
+Negative,Neutral,56
+Positive,Neutral,43

@@ -18,7 +18,8 @@ models/
 .env
 *.key
 
-# Jupyter
+# Jupyter Notebook
+*.ipynb
 .ipynb_checkpoints/
 
 # IDE
