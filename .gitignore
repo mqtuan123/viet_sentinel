@@ -3,6 +3,11 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+*.py[cod]
+.pytest_cache/
+
+# Environment
+.env
 
 # Dataset
 data/raw/
@@ -13,6 +18,11 @@ models/
 *.safetensors
 *.pt
 *.bin
+
+# SQLite
+storage/*.db
+storage/*.db-shm
+storage/*.db-wal
 
 # Secrets
 .env
