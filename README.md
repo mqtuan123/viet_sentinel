@@ -27,8 +27,8 @@ vietsentinel-ai/
 │   └── processed/          # Processed datasets
 ├── models/
 │   └── phobert-base/       # Fine-tuned PhoBERT model
-├── notebooks/              # Data exploration and model training
-├── reports/                # Evaluation metrics and benchmark results
+├── notebooks/              # Data exploration and training
+├── reports/                # Evaluation and benchmark results
 ├── src/
 │   └── preprocessing/      # Vietnamese text preprocessing
 ├── storage/                # SQLite database storage
@@ -39,17 +39,13 @@ vietsentinel-ai/
 ├── requirements.txt
 ├── .dockerignore
 ├── .env.example
+├── .gitignore
 └── README.md
 ```
 
-## Installation & Deployment
+## Installation
 
-### 1. Prerequisites
-
-- [Git](https://git-scm.com/)
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-
-### 2. Clone Repository
+### 1. Clone Repository
 
 ```bash
 git clone https://github.com/mqtuan123/viet_sentinel.git
@@ -57,34 +53,108 @@ git clone https://github.com/mqtuan123/viet_sentinel.git
 cd vietsentinel-ai
 ```
 
-### 3. Set Up the Model
+### 2. Set Up the Model
 
-The fine-tuned PhoBERT model weights are not included in the Git repository due to their large size.
+The fine-tuned PhoBERT model is not included in the Git repository due to its large size.
 
-Download the model and tokenizer files, then place them in:
-
-```text
-models/phobert-base/
-```
-
-Required files include:
+Place the model and tokenizer files in:
 
 ```text
-config.json
-model.safetensors
-tokenizer_config.json
-added_tokens.json
-vocab.txt
-bpe.codes
+models/
+└── phobert-base/
+    ├── config.json
+    ├── model.safetensors
+    ├── tokenizer_config.json
+    ├── added_tokens.json
+    ├── vocab.txt
+    └── bpe.codes
 ```
 
-### 4. Build Docker Images
+### 3. Install Dependencies
+
+Create and activate a virtual environment:
+
+**Windows PowerShell:**
+
+```powershell
+python -m venv .venv
+
+.\.venv\Scripts\Activate.ps1
+```
+
+Install required packages:
+
+```bash
+python -m pip install --upgrade pip
+
+pip install -r requirements.txt
+```
+
+## Run Locally
+
+The application consists of two services: FastAPI backend and Streamlit dashboard.
+
+### 1. Start FastAPI Backend
+
+Open the first terminal at the project root:
+
+```bash
+python -m uvicorn api.main:app --host 127.0.0.1 --port 8000 --reload
+```
+
+The API loads the fine-tuned PhoBERT model during application startup.
+
+Check API health:
+
+```text
+http://localhost:8000/health
+```
+
+API documentation:
+
+```text
+http://localhost:8000/docs
+```
+
+### 2. Start Streamlit Dashboard
+
+Open a second terminal at the project root and activate the virtual environment.
+
+Run:
+
+```bash
+python -m streamlit run dashboard/app.py
+```
+
+The dashboard connects to FastAPI using:
+
+```text
+http://127.0.0.1:8000
+```
+
+### 3. Access Application
+
+| Service | URL |
+|---|---|
+| Streamlit Dashboard | http://localhost:8501 |
+| FastAPI | http://localhost:8000 |
+| API Documentation | http://localhost:8000/docs |
+| Health Check | http://localhost:8000/health |
+
+## Run with Docker
+
+### 1. Prerequisites
+
+- Docker Desktop
+- Docker Compose
+
+### 2. Build Docker Images
 
 ```bash
 docker compose build
 ```
 
-### 5. Start Application
+### 3. Start Application
 
 ```bash
 docker compose up -d
@@ -96,46 +166,54 @@ Check running containers:
 docker compose ps
 ```
 
-### 6. Access Application
+### 4. View Logs
 
-| Service | URL |
-|---|---|
-| Streamlit Dashboard | http://localhost:8501 |
-| FastAPI | http://localhost:8000 |
-| API Documentation | http://localhost:8000/docs |
-| Health Check | http://localhost:8000/health |
-
-### 7. View Logs
+API:
 
 ```bash
 docker compose logs -f api
 ```
 
+Dashboard:
+
 ```bash
 docker compose logs -f dashboard
 ```
 
-### 8. Stop Application
+### 5. Stop Application
 
 ```bash
 docker compose down
 ```
 
-**Note:** SQLite data is stored in `storage/vietsentinel.db` and persisted on the host machine when containers are recreated.
+**Note:** SQLite data is stored in `storage/vietsentinel.db` and persists when containers are recreated.
 
-## Testing
+## Testing & Benchmarking
 
 Run automated tests:
 
 ```bash
+python -m pip install pytest
 python -m pytest tests/ -v
 ```
 
-Run API benchmark while the application is running:
+Run API benchmark while the backend is running:
 
 ```bash
 python reports/api_benchmark.py
 ```
+
+Benchmark results are saved in:
+
+```text
+reports/api_benchmark.csv
+```
+
+## License
+
+This project's source code is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+Third-party models and datasets are subject to their respective licenses and terms of use.
 
 ## Author
 
