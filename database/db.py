@@ -1,6 +1,10 @@
 import sqlite3
 import json
 from pathlib import Path
+from typing import Any
+import os
+from contextlib import contextmanager
+from typing import Generator
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -11,22 +15,43 @@ STORAGE_DIR.mkdir(
     exist_ok=True
 )
 
-DB_PATH = STORAGE_DIR / "vietsentinel.db"
+DB_PATH = Path(
+    os.getenv(
+        "DATABASE_PATH",
+        str(STORAGE_DIR / "vietsentinel.db")
+    )
+)
+
+DB_PATH.parent.mkdir(
+    parents=True,
+    exist_ok=True
+)
 
 SCHEMA_PATH = (
     BASE_DIR / "database" / "schema.sql"
 )
+@contextmanager
+def get_connection() -> Generator[sqlite3.Connection,None,None]:
 
-def get_connection():
-
-    conn = sqlite3.connect(DB_PATH, timeout=30)
+    conn = sqlite3.connect(
+        DB_PATH,
+        timeout=30
+    )
 
     conn.row_factory = sqlite3.Row
 
     conn.execute("PRAGMA foreign_keys = ON")
 
-    return conn
+    try:
+        yield conn
+        conn.commit()
 
+    except Exception:
+        conn.rollback()
+        raise
+
+    finally:
+        conn.close()
 
 def init_db():
     """Initialize SQLite database."""

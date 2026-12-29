@@ -1,12 +1,17 @@
 import time
 import requests
+import os
 
 from typing import Any
 
+API_BASE_URL = os.getenv(
+    "API_BASE_URL",
+    "http://127.0.0.1:8000"
+).rstrip("/")
 
-API_BASE_URL = "http://127.0.0.1:8000"
-
-TIMEOUT = 60
+TIMEOUT = int(
+    os.getenv("API_TIMEOUT", "120")
+)   
 
 
 class VietSentinelAPI:

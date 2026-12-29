@@ -1,0 +1,27 @@
+# Git
+.git
+.github
+
+# Python
+.venv/
+venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.env
+
+# Notebooks
+.ipynb_checkpoints/
+notebooks/
+*.ipynb
+
+# Training data
+data/raw/
+data/processed/
+
+# Model and database will be mounted
+models/
+storage/*.db

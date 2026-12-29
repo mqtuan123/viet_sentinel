@@ -1,0 +1,46 @@
+services:
+
+  api:
+    build: .
+    image: vietsentinel:latest
+
+    command: >
+      python -m uvicorn api.main:app
+      --host 0.0.0.0
+      --port 8000
+
+    environment:
+      MODEL_PATH: /app/models/phobert-base
+      DATABASE_PATH: /app/storage/vietsentinel.db
+      OMP_NUM_THREADS: "2"
+
+    volumes:
+      - ./models:/app/models:ro
+      - ./storage:/app/storage
+
+    ports:
+      - "8000:8000"
+
+    restart: unless-stopped
+
+
+  dashboard:
+    build: .
+    image: vietsentinel:latest
+
+    command: >
+      streamlit run dashboard/app.py
+      --server.address=0.0.0.0
+      --server.port=8501
+
+    environment:
+      API_BASE_URL: http://api:8000
+      PYTHONPATH: /app
+
+    ports:
+      - "8501:8501"
+
+    depends_on:
+      - api
+
+    restart: unless-stopped

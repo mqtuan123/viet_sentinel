@@ -1,13 +1,13 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 venv/
-*.py[cod]
 .pytest_cache/
 
-# Environment
+# Environment & Secrets
 .env
+*.key
 
 # Dataset
 data/raw/
@@ -24,13 +24,13 @@ storage/*.db
 storage/*.db-shm
 storage/*.db-wal
 
-# Secrets
-.env
-*.key
-
 # Jupyter Notebook
-*.ipynb
 .ipynb_checkpoints/
+*.ipynb
 
 # IDE
 .vscode/
+
+# Local test scripts
+/test_*.py
+/check_*.py

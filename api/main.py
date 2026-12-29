@@ -1,5 +1,6 @@
 import logging
 import time
+import os
 
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -14,6 +15,7 @@ from api.schemas import (
 )
 
 from database.db import (
+    init_db,
     get_predictions,
     get_request_count,
     get_prediction_count,
@@ -37,7 +39,12 @@ logger = logging.getLogger(__name__)
 # Model path
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-MODEL_PATH = BASE_DIR / "models" / "phobert-base"
+MODEL_PATH = Path(
+    os.getenv(
+        "MODEL_PATH",
+        str(BASE_DIR / "models" / "phobert-base")
+    )
+)
 
 
 # Load model when application starts
@@ -46,13 +53,19 @@ async def lifespan(app: FastAPI):
 
     logger.info("Starting VietSentinel API...")
 
+    # 1. Initialize database
+    init_db()
+
+    # 2. Initialize model service
     service = SentimentModelService(
         model_path=str(MODEL_PATH),
         max_length=256
     )
 
+    # 3. Load model
     try:
         service.load_model()
+
         app.state.model_service = service
 
         logger.info("VietSentinel API is ready")

@@ -39,13 +39,15 @@ class SentimentModelService:
         logger.info("Loading tokenizer...")
 
         self.tokenizer = AutoTokenizer.from_pretrained(
-            str(self.model_path)
+            str(self.model_path),
+            local_files_only=True
         )
 
         logger.info("Loading fine-tuned model...")
 
         self.model = AutoModelForSequenceClassification.from_pretrained(
-            str(self.model_path)
+            str(self.model_path),
+            local_files_only=True
         )
 
         self.model.to(self.device)
